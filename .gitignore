@@ -1,0 +1,21 @@
+# Python-generated files
+
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Editor settings
+.vscode/
